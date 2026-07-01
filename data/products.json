@@ -1,0 +1,26 @@
+{
+  "halo-circuit": {
+    "id": "halo-circuit",
+    "name": "Halo Circuit",
+    "price": 420,
+    "stock": 97
+  },
+  "nebula-lattice": {
+    "id": "nebula-lattice",
+    "name": "Nebula Lattice",
+    "price": 560,
+    "stock": 8
+  },
+  "aurora-threads": {
+    "id": "aurora-threads",
+    "name": "Aurora Threads",
+    "price": 380,
+    "stock": 16
+  },
+  "supernova-ring": {
+    "id": "supernova-ring",
+    "name": "Supernova Ring",
+    "price": 999.99,
+    "stock": 15
+  }
+}

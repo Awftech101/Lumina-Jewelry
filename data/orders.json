@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1782896330151,
+    "name": "adea",
+    "email": "adekanmbiadewale55@gmail.com",
+    "cart": [
+      {
+        "productId": "nebula-lattice",
+        "quantity": 5
+      },
+      {
+        "productId": "aurora-threads",
+        "quantity": 3
+      },
+      {
+        "productId": "halo-circuit",
+        "quantity": 2
+      }
+    ],
+    "totalAmount": 4780,
+    "payment": {
+      "cardLast4": "3456",
+      "expiry": "12/13"
+    },
+    "orderedAt": "2026-07-01T08:58:50.151Z",
+    "status": "paid"
+  },
+  {
+    "id": 1782897550358,
+    "name": "oooooo",
+    "email": "dtt@gmail.com",
+    "cart": [
+      {
+        "productId": "nebula-lattice",
+        "quantity": 1
+      },
+      {
+        "productId": "aurora-threads",
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 940,
+    "payment": {
+      "cardLast4": "3456",
+      "expiry": "24/09"
+    },
+    "orderedAt": "2026-07-01T09:19:10.359Z",
+    "status": "paid"
+  },
+  {
+    "id": 1782900654727,
+    "name": "Test User",
+    "email": "test@example.com",
+    "cart": [
+      {
+        "productId": "halo-circuit",
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 420,
+    "payment": {
+      "cardLast4": "4242",
+      "expiry": "12/30"
+    },
+    "orderedAt": "2026-07-01T10:10:54.727Z",
+    "status": "paid"
+  },
+  {
+    "id": 1782900705832,
+    "name": "Test User",
+    "email": "test@example.com",
+    "cart": [
+      {
+        "productId": "halo-circuit",
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 420,
+    "payment": {
+      "cardLast4": "4242",
+      "expiry": "12/30"
+    },
+    "orderedAt": "2026-07-01T10:11:45.832Z",
+    "status": "paid"
+  }
+]

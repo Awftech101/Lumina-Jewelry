@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login / Signup | Lumina Jewelry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-[#050712] text-white antialiased">
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-black/40 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+        <a href="index.html" class="text-2xl font-semibold tracking-[0.25em] text-white">LUMINA</a>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-4xl px-6 py-20 lg:py-24">
+      <section class="rounded-[2rem] border border-white/10 bg-white/5 p-10 shadow-lg shadow-black/20 backdrop-blur-xl">
+        <div class="grid gap-10 lg:grid-cols-2">
+          <div>
+            <p class="text-sm uppercase tracking-[0.35em] text-cyan-300">Secure access</p>
+            <h1 class="mt-4 text-4xl font-semibold tracking-tight text-white">Login or create an account.</h1>
+            <p class="mt-4 text-white/70">Choose a role and manage your experience. Admin access is reserved for store personnel, while customers can track orders and saved items.</p>
+            <div class="mt-10 space-y-4 rounded-[2rem] border border-white/10 bg-[#0b1421] p-6 text-white/70">
+              <p class="text-sm uppercase tracking-[0.25em] text-white/50">Admin test credentials</p>
+              <p><strong>Email:</strong> admin@lumina.com</p>
+              <p><strong>Password:</strong> Admin123!</p>
+            </div>
+          </div>
+          <div class="space-y-8">
+            <div class="rounded-[1.75rem] border border-white/10 bg-[#0c1726] p-8">
+              <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Login</p>
+              <form id="loginForm" class="mt-6 space-y-5">
+                <div>
+                  <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="loginEmail">Email</label>
+                  <input id="loginEmail" name="email" type="email" required placeholder="you@example.com" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+                </div>
+                <div>
+                  <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="loginPassword">Password</label>
+                  <input id="loginPassword" name="password" type="password" required placeholder="••••••••" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+                </div>
+                <button type="submit" class="inline-flex w-full items-center justify-center rounded-full bg-cyan-400 px-6 py-4 text-sm font-semibold uppercase tracking-[0.25em] text-slate-950 transition hover:bg-cyan-300">Login</button>
+              </form>
+            </div>
+
+            <div class="rounded-[1.75rem] border border-white/10 bg-[#0c1726] p-8">
+              <p class="text-sm uppercase tracking-[0.3em] text-pink-300">Signup</p>
+              <form id="signupForm" class="mt-6 space-y-5">
+                <div>
+                  <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="signupName">Full name</label>
+                  <input id="signupName" name="name" type="text" required placeholder="Your name" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+                </div>
+                <div>
+                  <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="signupEmail">Email</label>
+                  <input id="signupEmail" name="email" type="email" required placeholder="you@example.com" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+                </div>
+                <div>
+                  <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="signupPassword">Password</label>
+                  <input id="signupPassword" name="password" type="password" required placeholder="Create password" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+                </div>
+                <button type="submit" class="inline-flex w-full items-center justify-center rounded-full bg-white/5 px-6 py-4 text-sm font-semibold uppercase tracking-[0.25em] text-white transition hover:bg-white/10">Create account</button>
+              </form>
+            </div>
+
+            <p id="authFeedback" class="rounded-3xl border border-transparent bg-white/10 px-5 py-4 text-sm text-cyan-200"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="session.js"></script>
+    <script src="auth.js"></script>
+  </body>
+</html>

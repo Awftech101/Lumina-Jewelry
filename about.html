@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Lumina Jewelry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-[#050712] text-white antialiased">
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-black/40 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+        <a href="index.html" class="text-2xl font-semibold tracking-[0.25em] text-white">LUMINA</a>
+        <nav class="hidden items-center gap-8 md:flex">
+          <a href="collections.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Collections</a>
+          <a href="about.html" class="text-sm uppercase tracking-[0.25em] text-white">About</a>
+          <a href="contact.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Contact</a>
+          <a href="user.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Account</a>
+          <a href="admin.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Admin</a>
+          <a id="authNavItem" href="auth.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Login</a>
+        </nav>
+        <button id="menuButtonAbout" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white md:hidden">
+          <span class="sr-only">Toggle navigation</span>
+          <svg viewBox="0 0 24 24" class="h-6 w-6 menu-toggle-icon" fill="none" stroke="currentColor" stroke-width="2">
+            <path class="icon-hamburger" d="M4 6h16M4 12h16M4 18h16" />
+            <path class="icon-close" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+      <div id="mobileMenuAbout" class="drawer-closed nav-drawer border-t border-white/10 bg-[#04070f]/95 px-6 py-5 md:hidden">
+        <a href="collections.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Collections</a>
+        <a href="about.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white">About</a>
+        <a href="contact.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Contact</a>
+        <a href="user.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Account</a>
+        <a href="admin.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Admin</a>
+        <a id="authMobileItem" href="auth.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Login</a>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-6 py-20 lg:py-24">
+      <section class="text-center">
+        <p class="text-sm uppercase tracking-[0.35em] text-cyan-300">Brand story</p>
+        <h1 class="mt-4 text-5xl font-semibold tracking-tight text-white sm:text-6xl">A visionary brand for modern luxury.</h1>
+        <p class="mx-auto mt-6 max-w-3xl text-lg leading-8 text-white/70">LUMINA is where experimental form meets luminous materials. Our mission is to create jewelry that feels futuristic, meaningful, and confidently wearable.</p>
+      </section>
+
+      <section class="mt-20 grid gap-10 lg:grid-cols-2">
+        <div class="rounded-[2rem] border border-white/10 bg-white/5 p-10 shadow-[0_30px_90px_-60px_rgba(0,0,0,0.7)] backdrop-blur-xl">
+          <h2 class="text-3xl font-semibold text-white">Our philosophy</h2>
+          <p class="mt-6 text-white/70 leading-8">We believe jewelry should engage all senses: light, texture, contrast, and motion. Each design is conceived with architectural precision and finished with artisan care.</p>
+          <p class="mt-5 text-white/70 leading-8">From materials sourced responsibly to limited editions that celebrate personal identity, our pieces are made for those who want elegance with an edge.</p>
+        </div>
+        <div class="rounded-[2rem] border border-white/10 bg-white/5 p-10 shadow-[0_30px_90px_-60px_rgba(0,0,0,0.7)] backdrop-blur-xl">
+          <h2 class="text-3xl font-semibold text-white">Craft and sustainability</h2>
+          <p class="mt-6 text-white/70 leading-8">We use premium metals, recycled precious materials, and lab-grown gems where possible. Every component is selected to minimize waste and maximize enduring beauty.</p>
+          <p class="mt-5 text-white/70 leading-8">Our atelier blends digital precision with hand finishing, ensuring each piece is polished, balanced, and ready to become a signature statement.</p>
+        </div>
+      </section>
+
+      <section class="mt-20 rounded-[2rem] border border-white/10 bg-white/5 p-10 shadow-lg shadow-black/20 backdrop-blur-xl lg:p-14">
+        <div class="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+          <div>
+            <p class="text-sm uppercase tracking-[0.3em] text-white/50">The team</p>
+            <h2 class="mt-4 text-4xl font-semibold text-white">Designers of tomorrow.</h2>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-3xl bg-slate-950/80 p-6">
+              <p class="text-sm uppercase tracking-[0.3em] text-white/50">Eira K.</p>
+              <p class="mt-3 text-white/70">Creative director blending architecture and jewelry into light-infused pieces.</p>
+            </div>
+            <div class="rounded-3xl bg-slate-950/80 p-6">
+              <p class="text-sm uppercase tracking-[0.3em] text-white/50">Mia S.</p>
+              <p class="mt-3 text-white/70">Senior jeweler focusing on craftsmanship, finish, and sustainable material sourcing.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-[#04070f] px-6 py-10 text-white/60">
+      <div class="mx-auto flex max-w-7xl flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+        <p class="text-sm">© 2026 LUMINA Jewelry. Crafted for luminous lives.</p>
+        <div class="flex flex-wrap gap-6 text-sm">
+          <a href="index.html" class="hover:text-white">Home</a>
+          <a href="collections.html" class="hover:text-white">Collections</a>
+          <a href="about.html" class="hover:text-white">About</a>
+          <a href="contact.html" class="hover:text-white">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="session.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

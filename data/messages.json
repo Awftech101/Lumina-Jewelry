@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1780912689954,
+    "name": "aaaaaaa",
+    "email": "aaaaaaaaaa@gmail.com",
+    "message": "blah blah blahship",
+    "receivedAt": "2026-06-08T09:58:09.954Z",
+    "status": "read"
+  },
+  {
+    "id": 1780912758607,
+    "name": "Meeky Nelson",
+    "email": "meekynelson@gmail.com",
+    "message": "Power!!!!!!!!!!!",
+    "receivedAt": "2026-06-08T09:59:18.607Z",
+    "status": "read"
+  },
+  {
+    "id": 1782808801020,
+    "name": "Meeky Nelson",
+    "email": "meekynelson@gmail.com",
+    "message": "Power!!!!!!!!!!!",
+    "receivedAt": "2026-06-30T08:40:01.020Z",
+    "status": "read"
+  },
+  {
+    "id": 1782895363002,
+    "name": "wwwwww",
+    "email": "ww@gmail.com",
+    "message": "w4r44",
+    "receivedAt": "2026-07-01T08:42:43.002Z",
+    "status": "read"
+  },
+  {
+    "id": 1782900654449,
+    "name": "Test User",
+    "email": "test@example.com",
+    "message": "Hello from test.",
+    "receivedAt": "2026-07-01T10:10:54.449Z",
+    "status": "new"
+  }
+]

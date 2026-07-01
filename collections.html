@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collections | Lumina Jewelry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-[#050712] text-white antialiased">
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-black/40 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+        <a href="index.html" class="text-2xl font-semibold tracking-[0.25em] text-white">LUMINA</a>
+        <nav class="hidden items-center gap-8 md:flex">
+          <a href="collections.html" class="text-sm uppercase tracking-[0.25em] text-white">Collections</a>
+          <a href="about.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">About</a>
+          <a href="contact.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Contact</a>
+          <a href="user.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Account</a>
+          <a href="admin.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Admin</a>
+          <a id="authNavItem" href="auth.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Login</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button id="wishlistBadgeButton" type="button" class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-3 text-sm uppercase tracking-[0.25em] text-white transition hover:bg-white/10">
+            <span>Wishlist</span>
+            <span id="wishlistCountBadge" class="rounded-full bg-white/5 px-3 py-1 text-xs font-semibold text-white/90">0</span>
+          </button>
+          <button id="cartToggle" class="items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-3 text-sm uppercase tracking-[0.25em] text-white transition hover:bg-white/10">
+            <span>Cart</span>
+            <span id="cartCount" class="rounded-full bg-cyan-400 px-3 py-1 text-xs font-semibold text-slate-950">0</span>
+          </button>
+        </div>
+        <button id="menuButtonCollections" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white md:hidden">
+          <span class="sr-only">Toggle navigation</span>
+          <svg viewBox="0 0 24 24" class="h-6 w-6 menu-toggle-icon" fill="none" stroke="currentColor" stroke-width="2">
+            <path class="icon-hamburger" d="M4 6h16M4 12h16M4 18h16" />
+            <path class="icon-close" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+      <div id="mobileMenuCollections" class="drawer-closed nav-drawer border-t border-white/10 bg-[#04070f]/95 px-6 py-5 md:hidden">
+        <a href="collections.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white">Collections</a>
+        <a href="about.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">About</a>
+        <a href="contact.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Contact</a>
+        <a href="user.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Account</a>
+        <a href="admin.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Admin</a>
+        <a id="authMobileItem" href="auth.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Login</a>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-6 py-20 lg:py-24">
+      <section class="space-y-6 text-center">
+        <p class="text-sm uppercase tracking-[0.35em] text-cyan-300">Featured Collections</p>
+        <h1 class="text-5xl font-semibold tracking-tight text-white sm:text-6xl">Jewelry with a luminous future.</h1>
+        <p class="mx-auto max-w-2xl text-lg leading-8 text-white/70">Explore stunning rings, necklaces, earrings, and accessories crafted to feel elegant, bold, and unforgettable.</p>
+      </section>
+
+      <section class="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-[2rem] border border-white/10 bg-white/5 p-6 shadow-lg shadow-black/10">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="rounded-full border border-white/10 bg-slate-950/80 px-4 py-2 text-xs uppercase tracking-[0.35em] text-cyan-300">Fast global shipping</span>
+          <span class="rounded-full border border-white/10 bg-slate-950/80 px-4 py-2 text-xs uppercase tracking-[0.35em] text-cyan-300">Secure checkout</span>
+          <span class="rounded-full border border-white/10 bg-slate-950/80 px-4 py-2 text-xs uppercase tracking-[0.35em] text-cyan-300">Premium packaging</span>
+          <span class="rounded-full border border-white/10 bg-slate-950/80 px-4 py-2 text-xs uppercase tracking-[0.35em] text-cyan-300">24/7 customer care</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <button type="button" data-filter="all" class="filter-button rounded-full border border-cyan-300 bg-cyan-400 px-5 py-3 text-xs uppercase tracking-[0.35em] text-slate-950 transition hover:bg-cyan-300">All</button>
+          <button type="button" data-filter="rings" class="filter-button rounded-full border border-white/10 bg-white/5 px-5 py-3 text-xs uppercase tracking-[0.35em] text-white/70 transition hover:border-cyan-300 hover:text-white">Rings</button>
+          <button type="button" data-filter="necklaces" class="filter-button rounded-full border border-white/10 bg-white/5 px-5 py-3 text-xs uppercase tracking-[0.35em] text-white/70 transition hover:border-cyan-300 hover:text-white">Necklaces</button>
+          <button type="button" data-filter="earrings" class="filter-button rounded-full border border-white/10 bg-white/5 px-5 py-3 text-xs uppercase tracking-[0.35em] text-white/70 transition hover:border-cyan-300 hover:text-white">Earrings</button>
+        </div>
+      </section>
+
+      <section class="mt-16 grid gap-8 sm:grid-cols-2 xl:grid-cols-3" id="productGrid">
+        <article data-product-id="halo-circuit" data-category="rings" class="group overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 shadow-[0_30px_90px_-60px_rgba(0,0,0,0.7)] transition duration-300 hover:-translate-y-1">
+          <img src="images/halo-circuit.svg" alt="Halo Circuit ring" class="h-[320px] w-full object-cover" />
+          <div class="space-y-4 p-8">
+            <span class="text-xs uppercase tracking-[0.35em] text-white/50">Rings</span>
+            <h2 class="text-2xl font-semibold text-white">Halo Circuit</h2>
+            <p class="text-white/70">A sculpted ring with inset diamonds and a polished tech-inspired band.</p>
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <p class="text-lg font-semibold text-white">$420</p>
+              <div class="flex flex-wrap gap-3">
+                <button type="button" data-product-id="halo-circuit" class="add-to-cart-button inline-flex items-center gap-2 rounded-full bg-cyan-400 px-4 py-3 text-sm font-semibold uppercase tracking-[0.25em] text-slate-950 transition hover:bg-cyan-300">Add to cart</button>
+                <button type="button" data-product-id="halo-circuit" class="quick-view-button inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold uppercase tracking-[0.25em] text-white/70 transition hover:border-cyan-300 hover:text-white">Quick view</button>
+                <button type="button" data-product-id="halo-circuit" class="save-for-later-button inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold uppercase tracking-[0.25em] text-white/70 transition hover:border-cyan-300 hover:text-white">Save later</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article data-product-id="nebula-lattice" data-category="necklaces" class="group overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 shadow-[0_30px_90px_-60px_rgba(0,0,0,0.7)] transition duration-300 hover:-translate-y-1">
+          <img src="images/nebula-lattice.svg" alt="Nebula Lattice necklace" class="h-[320px] w-full object-cover" />
+          <div class="space-y-4 p-8">
+            <span class="text-xs uppercase tracking-[0.35em] text-white/50">Necklaces</span>
+            <h2 class="text-2xl font-semibold text-white">Nebula Lattice</h2>
+            <p class="text-white/70">A floating pendant with layered struts and luminous gemstone accents.</p>
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <p class="text-lg font-semibold text-white">$560</p>
+              <div class="flex flex-wrap gap-3">
+                <button type="button" data-product-id="nebula-lattice" class="add-to-cart-button inline-flex items-center gap-2 rounded-full bg-cyan-400 px-4 py-3 text-sm font-semibold uppercase tracking-[0.25em] text-slate-950 transition hover:bg-cyan-300">Add to cart</button>
+                <button type="button" data-product-id="nebula-lattice" class="quick-view-button inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold uppercase tracking-[0.25em] text-white/70 transition hover:border-cyan-300 hover:text-white">Quick view</button>
+                <button type="button" data-product-id="nebula-lattice" class="save-for-later-button inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold uppercase tracking-[0.25em] text-white/70 transition hover:border-cyan-300 hover:text-white">Save later</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article data-product-id="aurora-threads" data-category="earrings" class="group overflow-hidden rounded-[2rem] border border-white/10 bg-white/5 shadow-[0_30px_90px_-60px_rgba(0,0,0,0.7)] transition duration-300 hover:-translate-y-1">
+          <img src="images/aurora-threads.svg" alt="Aurora Threads earrings" class="h-[320px] w-full object-cover" />
+          <div class="space-y-4 p-8">
+            <span class="text-xs uppercase tracking-[0.35em] text-white/50">Earrings</span>
+            <h2 class="text-2xl font-semibold text-white">Aurora Threads</h2>
+            <p class="text-white/70">Fine filament earrings with prismatic glints and fluid movement.</p>
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <p class="text-lg font-semibold text-white">$380</p>
+              <div class="flex flex-wrap gap-3">
+                <button type="button" data-product-id="aurora-threads" class="add-to-cart-button inline-flex items-center gap-2 rounded-full bg-cyan-400 px-4 py-3 text-sm font-semibold uppercase tracking-[0.25em] text-slate-950 transition hover:bg-cyan-300">Add to cart</button>
+                <button type="button" data-product-id="aurora-threads" class="quick-view-button inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold uppercase tracking-[0.25em] text-white/70 transition hover:border-cyan-300 hover:text-white">Quick view</button>
+                <button type="button" data-product-id="aurora-threads" class="save-for-later-button inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-3 text-sm font-semibold uppercase tracking-[0.25em] text-white/70 transition hover:border-cyan-300 hover:text-white">Save later</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <div id="quickViewModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-6">
+        <div class="relative w-full max-w-4xl overflow-hidden rounded-[2rem] border border-white/10 bg-slate-950/95 shadow-2xl shadow-black/60">
+          <button id="quickViewClose" type="button" class="absolute right-4 top-4 inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white transition hover:bg-white/10">×</button>
+          <div class="grid gap-6 p-8 lg:grid-cols-[0.95fr_1.05fr]">
+            <div class="rounded-[1.75rem] bg-[#0b1421] p-6">
+              <img id="quickViewImage" src="images/halo-circuit.svg" alt="Product image" class="h-80 w-full rounded-[1.75rem] object-cover" />
+            </div>
+            <div class="space-y-6">
+              <div>
+                <p id="quickViewCategory" class="text-xs uppercase tracking-[0.35em] text-cyan-300">Rings</p>
+                <h2 id="quickViewName" class="mt-4 text-4xl font-semibold text-white">Halo Circuit</h2>
+              </div>
+              <p id="quickViewDescription" class="text-white/70">A sculpted ring with inset diamonds and a polished tech-inspired band.</p>
+              <div class="grid gap-3 sm:grid-cols-2">
+                <div class="rounded-[1.5rem] border border-white/10 bg-white/5 p-5">
+                  <p class="text-sm uppercase tracking-[0.25em] text-white/50">Price</p>
+                  <p id="quickViewPrice" class="mt-3 text-3xl font-semibold text-white">$420</p>
+                </div>
+                <div class="rounded-[1.5rem] border border-white/10 bg-white/5 p-5">
+                  <p class="text-sm uppercase tracking-[0.25em] text-white/50">Available</p>
+                  <p class="mt-3 text-3xl font-semibold text-white">Ready to ship</p>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-3">
+                <button id="quickViewAddToCart" type="button" class="inline-flex items-center justify-center rounded-full bg-cyan-400 px-6 py-4 text-sm font-semibold uppercase tracking-[0.25em] text-slate-950 transition hover:bg-cyan-300">Add to cart</button>
+                <button id="quickViewSaveButton" type="button" class="inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-6 py-4 text-sm font-semibold uppercase tracking-[0.25em] text-white transition hover:border-cyan-300 hover:text-white">Save later</button>
+                <button id="quickViewCloseButton" type="button" class="inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-6 py-4 text-sm font-semibold uppercase tracking-[0.25em] text-white transition hover:border-cyan-300 hover:text-white">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section id="cartSection" class="mt-20 hidden gap-10 lg:grid lg:grid-cols-[0.9fr_0.95fr]">
+        <div class="space-y-8">
+          <div class="rounded-[2rem] border border-white/10 bg-white/5 p-10 shadow-lg shadow-black/20 backdrop-blur-xl">
+            <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Shop the collection</p>
+                <h2 class="mt-4 text-4xl font-semibold text-white">Browse ready-to-ship jewelry.</h2>
+              </div>
+              <div class="rounded-full border border-white/10 bg-slate-950/80 px-5 py-3 text-sm text-white/70">Free shipping on orders over $500</div>
+            </div>
+            <p class="mt-6 text-white/70">Add pieces to your cart, review your total, and complete checkout with a simple payment flow.</p>
+          </div>
+
+          <div class="rounded-[2rem] border border-white/10 bg-white/5 p-10 shadow-lg shadow-black/20 backdrop-blur-xl">
+            <div class="flex items-center justify-between gap-4">
+              <div>
+                <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Goods available</p>
+                <h3 class="mt-4 text-3xl font-semibold text-white">Featured products</h3>
+              </div>
+              <p id="productCount" class="text-sm uppercase tracking-[0.25em] text-white/50">Showing 3 items</p>
+            </div>
+            <div class="mt-8 grid gap-6 sm:grid-cols-2">
+              <div class="rounded-[1.75rem] border border-white/10 bg-slate-950/80 p-6">
+                <p class="text-xs uppercase tracking-[0.35em] text-white/50">Ring</p>
+                <p class="mt-3 text-xl font-semibold text-white">Halo Circuit</p>
+                <p class="mt-2 text-white/70">$420 · polished titanium and diamonds.</p>
+              </div>
+              <div class="rounded-[1.75rem] border border-white/10 bg-slate-950/80 p-6">
+                <p class="text-xs uppercase tracking-[0.35em] text-white/50">Necklace</p>
+                <p class="mt-3 text-xl font-semibold text-white">Nebula Lattice</p>
+                <p class="mt-2 text-white/70">$560 · floating pendant with luminous gemstone.</p>
+              </div>
+              <div class="rounded-[1.75rem] border border-white/10 bg-slate-950/80 p-6">
+                <p class="text-xs uppercase tracking-[0.35em] text-white/50">Earrings</p>
+                <p class="mt-3 text-xl font-semibold text-white">Aurora Threads</p>
+                <p class="mt-2 text-white/70">$380 · fine filaments for subtle movement.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="space-y-6">
+          <div class="rounded-[2rem] border border-white/10 bg-slate-950/90 p-8 shadow-[0_24px_60px_-30px_rgba(0,0,0,0.65)]">
+            <div class="flex items-center justify-between gap-4">
+              <div>
+                <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Shopping cart</p>
+                <h3 class="mt-3 text-3xl font-semibold text-white">Your order</h3>
+              </div>
+              <span id="cartSummaryCount" class="rounded-full bg-white/5 px-4 py-2 text-sm text-white/70">0 items</span>
+            </div>
+
+            <div id="cartItems" class="mt-8 space-y-4"></div>
+
+            <div class="mt-8 rounded-[1.75rem] bg-[#0c1726] p-6">
+              <div class="flex items-center justify-between text-white/70">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0.00</span>
+              </div>
+              <div class="mt-4 flex items-center justify-between text-white/70">
+                <span>Shipping</span>
+                <span id="cartShipping">$25.00</span>
+              </div>
+              <div class="mt-4 flex items-center justify-between border-t border-white/10 pt-4 text-xl font-semibold text-white">
+                <span>Total</span>
+                <span id="cartTotal">$0.00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-[2rem] border border-white/10 bg-slate-950/90 p-8 shadow-[0_24px_60px_-30px_rgba(0,0,0,0.65)]">
+            <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Checkout</p>
+            <h3 class="mt-4 text-3xl font-semibold text-white">Payment details</h3>
+            <p class="mt-3 text-white/70">Complete your purchase with secure card entry. We do not store your full card number.</p>
+
+            <form id="checkoutForm" action="/api/checkout" class="space-y-5">
+              <div>
+                <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="checkoutName">Name on card</label>
+                <input id="checkoutName" name="name" type="text" required placeholder="Full name" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+              </div>
+              <div>
+                <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="checkoutEmail">Email</label>
+                <input id="checkoutEmail" name="email" type="email" required placeholder="you@example.com" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+              </div>
+              <div>
+                <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="cardNumber">Card number</label>
+                <input id="cardNumber" name="cardNumber" type="text" required placeholder="1234 5678 9012 3456" maxlength="19" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+              </div>
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="cardExpiry">Expiry</label>
+                  <input id="cardExpiry" name="cardExpiry" type="text" required placeholder="MM/YY" maxlength="5" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+                </div>
+                <div>
+                  <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="cardCvc">CVC</label>
+                  <input id="cardCvc" name="cardCvc" type="text" required placeholder="123" maxlength="4" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+                </div>
+              </div>
+              <button type="submit" class="inline-flex w-full items-center justify-center rounded-full bg-cyan-400 px-6 py-4 text-sm font-semibold uppercase tracking-[0.25em] text-slate-950 transition hover:bg-cyan-300">Place order</button>
+              <p id="checkoutFeedback" class="hidden rounded-3xl border border-transparent bg-white/10 px-5 py-4 text-sm text-cyan-200"></p>
+            </form>
+          </div>
+        </aside>
+      </section>
+
+      <section class="mt-20 rounded-[2rem] border border-white/10 bg-white/5 p-10 shadow-lg shadow-black/20 backdrop-blur-xl lg:p-14">
+        <div class="grid gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+          <div>
+            <p class="text-sm uppercase tracking-[0.3em] text-white/50">Custom commissions</p>
+            <h2 class="mt-4 text-4xl font-semibold text-white">Designed to your story.</h2>
+            <p class="mt-6 text-white/70">We collaborate with clients to create bespoke pieces shaped by personal symbolism and contemporary artistry.</p>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+              <h3 class="font-semibold text-white">Consultation</h3>
+              <p class="mt-3 text-white/70">Book a private session to define your vision.</p>
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+              <h3 class="font-semibold text-white">Prototype</h3>
+              <p class="mt-3 text-white/70">Preview CAD renders and material samples.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-[#04070f] px-6 py-10 text-white/60">
+      <div class="mx-auto flex max-w-7xl flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+        <p class="text-sm">© 2026 LUMINA Jewelry. Crafted for luminous lives.</p>
+        <div class="flex flex-wrap gap-6 text-sm">
+          <a href="index.html" class="hover:text-white">Home</a>
+          <a href="collections.html" class="hover:text-white">Collections</a>
+          <a href="about.html" class="hover:text-white">About</a>
+          <a href="contact.html" class="hover:text-white">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="session.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

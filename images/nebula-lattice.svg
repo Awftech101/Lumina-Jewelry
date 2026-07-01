@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Nebula Lattice necklace">
+  <defs>
+    <linearGradient id="chain-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="#0f172a" />
+  <path d="M140 120 C240 80 400 80 500 120" fill="none" stroke="url(#chain-grad)" stroke-width="14" filter="url(#soft-glow)" />
+  <path d="M180 128 C240 180 400 180 460 128" fill="none" stroke="#e2e8f0" stroke-width="6" opacity="0.35" />
+  <ellipse cx="320" cy="260" rx="70" ry="80" fill="none" stroke="url(#chain-grad)" stroke-width="18" />
+  <ellipse cx="320" cy="260" rx="30" ry="34" fill="rgba(248,250,252,0.08)" />
+  <circle cx="320" cy="260" r="12" fill="#f8fafc" />
+</svg>

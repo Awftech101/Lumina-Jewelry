@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account | Lumina Jewelry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-[#050712] text-white antialiased">
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-black/40 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+        <a href="index.html" class="text-2xl font-semibold tracking-[0.25em] text-white">LUMINA</a>
+        <nav class="hidden items-center gap-8 md:flex">
+          <a href="collections.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Collections</a>
+          <a href="about.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">About</a>
+          <a href="contact.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Contact</a>
+          <a href="user.html" class="text-sm uppercase tracking-[0.25em] text-white">Account</a>
+          <a href="admin.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Admin</a>
+          <a id="authNavItem" href="auth.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Login</a>
+        </nav>
+        <button id="menuButtonUser" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white md:hidden">
+          <span class="sr-only">Toggle navigation</span>
+          <svg viewBox="0 0 24 24" class="h-6 w-6 menu-toggle-icon" fill="none" stroke="currentColor" stroke-width="2">
+            <path class="icon-hamburger" d="M4 6h16M4 12h16M4 18h16" />
+            <path class="icon-close" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+      <div id="mobileMenuUser" class="drawer-closed nav-drawer border-t border-white/10 bg-[#04070f]/95 px-6 py-5 md:hidden">
+        <a href="collections.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Collections</a>
+        <a href="about.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">About</a>
+        <a href="contact.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Contact</a>
+        <a href="user.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white">Account</a>
+        <a href="admin.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Admin</a>
+        <a id="authMobileItem" href="auth.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Login</a>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-6 py-16 lg:py-20">
+      <section class="mb-12 rounded-[2rem] border border-white/10 bg-white/5 p-10 shadow-lg shadow-black/20 backdrop-blur-xl">
+        <p class="text-sm uppercase tracking-[0.35em] text-cyan-300">Customer portal</p>
+        <h1 class="mt-4 text-5xl font-semibold tracking-tight text-white">Your orders and account details.</h1>
+        <p class="mt-6 max-w-2xl text-lg leading-8 text-white/70">Lookup your order history, track a purchase, or review saved items right from your account page.</p>
+      </section>
+
+      <section class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+        <div class="rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-lg shadow-black/20">
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Order lookup</p>
+              <h2 class="mt-4 text-3xl font-semibold text-white">Find your purchase</h2>
+            </div>
+          </div>
+
+          <form id="orderLookupForm" class="mt-8 grid gap-5">
+            <div>
+              <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="lookupEmail">Email address</label>
+              <input id="lookupEmail" name="email" type="email" required placeholder="you@example.com" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+            </div>
+            <div>
+              <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="lookupOrderId">Order ID</label>
+              <input id="lookupOrderId" name="orderId" type="text" required placeholder="Order #123456" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" />
+            </div>
+            <button type="submit" class="inline-flex w-full items-center justify-center rounded-full bg-cyan-400 px-6 py-4 text-sm font-semibold uppercase tracking-[0.25em] text-slate-950 transition hover:bg-cyan-300">Search order</button>
+          </form>
+
+          <div id="lookupResult" class="mt-8 rounded-[1.75rem] border border-white/10 bg-[#09111f] p-6 text-white/70"></div>
+        </div>
+
+        <div class="space-y-8">
+          <div class="rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-lg shadow-black/20">
+            <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Account summary</p>
+            <div class="mt-8 grid gap-6 sm:grid-cols-2">
+              <div class="rounded-[1.75rem] bg-slate-950/90 p-6">
+                <p class="text-xs uppercase tracking-[0.25em] text-white/50">Recent order</p>
+                <p id="recentOrderId" class="mt-4 text-3xl font-semibold text-white">—</p>
+              </div>
+              <div class="rounded-[1.75rem] bg-slate-950/90 p-6">
+                <p class="text-xs uppercase tracking-[0.25em] text-white/50">Total spent</p>
+                <p id="totalSpent" class="mt-4 text-3xl font-semibold text-white">$0.00</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-[2rem] border border-white/10 bg-white/5 p-8 shadow-lg shadow-black/20">
+            <p class="text-sm uppercase tracking-[0.3em] text-cyan-300">Saved items</p>
+            <div id="accountWishlist" class="mt-8 space-y-4"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="session.js"></script>
+    <script>
+      window.addEventListener('DOMContentLoaded', () => {
+        authSession.requireRole('user');
+      });
+
+      const orderLookupForm = document.getElementById('orderLookupForm');
+      const lookupResult = document.getElementById('lookupResult');
+      const recentOrderId = document.getElementById('recentOrderId');
+      const totalSpent = document.getElementById('totalSpent');
+      const accountWishlist = document.getElementById('accountWishlist');
+
+      async function fetchOrders() {
+        const response = await fetch('/api/orders');
+        const data = await response.json();
+        return data.orders || [];
+      }
+
+      function formatCurrency(amount) {
+        return `$${amount.toFixed(2)}`;
+      }
+
+      async function renderAccountSummary() {
+        const orders = await fetchOrders();
+        if (orders.length === 0) {
+          recentOrderId.textContent = '—';
+          totalSpent.textContent = '$0.00';
+          return;
+        }
+
+        const sorted = orders.slice().sort((a, b) => new Date(b.orderedAt) - new Date(a.orderedAt));
+        recentOrderId.textContent = `#${sorted[0].id}`;
+        totalSpent.textContent = formatCurrency(sorted.reduce((sum, order) => sum + (order.totalAmount || 0), 0));
+      }
+
+      function renderWishlist() {
+        const wishlist = JSON.parse(localStorage.getItem('luminaWishlist') || '[]');
+        if (!accountWishlist) return;
+        accountWishlist.innerHTML = '';
+
+        if (wishlist.length === 0) {
+          accountWishlist.innerHTML = '<p class="text-white/60">No saved items yet.</p>';
+          return;
+        }
+
+        accountWishlist.innerHTML = wishlist.map((productId) => {
+          const product = products[productId] || { name: productId };
+          return `
+            <div class="rounded-[1.5rem] border border-white/10 bg-[#0b1421] p-5">
+              <p class="text-sm uppercase tracking-[0.25em] text-cyan-300">${product.name}</p>
+              <p class="mt-2 text-white/70">Saved item</p>
+            </div>
+          `;
+        }).join('');
+      }
+
+      const products = {
+        'halo-circuit': { id: 'halo-circuit', name: 'Halo Circuit' },
+        'nebula-lattice': { id: 'nebula-lattice', name: 'Nebula Lattice' },
+        'aurora-threads': { id: 'aurora-threads', name: 'Aurora Threads' },
+      };
+
+      orderLookupForm.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const formData = new FormData(orderLookupForm);
+        const email = formData.get('email');
+        const rawOrderId = String(formData.get('orderId') || '');
+        const orderId = Number(rawOrderId.replace(/[^0-9]/g, ''));
+
+        const orders = await fetchOrders();
+        const found = orders.find((order) => order.id === orderId && order.email.toLowerCase() === String(email).trim().toLowerCase());
+
+        if (!found) {
+          lookupResult.innerHTML = '<p class="text-white/70">No order found for that email and order ID.</p>';
+          return;
+        }
+
+        lookupResult.innerHTML = `
+          <div class="rounded-[1.5rem] border border-white/10 bg-[#0b1421] p-6">
+            <p class="text-sm uppercase tracking-[0.25em] text-cyan-300">Order #${found.id}</p>
+            <p class="mt-4 text-lg font-semibold text-white">Status: ${found.status || 'pending'}</p>
+            <p class="mt-2 text-white/70">Total: ${formatCurrency(found.totalAmount || 0)}</p>
+            <p class="mt-2 text-white/70">Placed: ${new Date(found.orderedAt).toLocaleString()}</p>
+            <p class="mt-4 text-white/70">Items: ${found.cart ? found.cart.map((item) => `${item.quantity}× ${item.productId}`).join(', ') : found.product}</p>
+          </div>
+        `;
+      });
+
+      renderAccountSummary();
+      renderWishlist();
+    </script>
+    <script src="app.js"></script>
+  </body>
+</html>

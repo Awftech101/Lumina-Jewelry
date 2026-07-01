@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Aurora Threads earrings">
+  <defs>
+    <linearGradient id="thread-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <filter id="glow-stage" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="#0f172a" />
+  <path d="M200 100 C240 180 280 340 320 420" fill="none" stroke="url(#thread-grad)" stroke-width="14" filter="url(#glow-stage)" />
+  <path d="M440 100 C400 180 360 340 320 420" fill="none" stroke="url(#thread-grad)" stroke-width="14" filter="url(#glow-stage)" />
+  <circle cx="320" cy="420" r="24" fill="#f8fafc" opacity="0.9" />
+  <circle cx="320" cy="420" r="12" fill="#38bdf8" />
+  <path d="M190 100 L210 120" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.7" />
+  <path d="M450 100 L430 120" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.7" />
+</svg>

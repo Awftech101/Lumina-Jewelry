@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Lumina Jewelry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-[#050712] text-white antialiased">
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-black/40 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+        <a href="index.html" class="text-2xl font-semibold tracking-[0.25em] text-white">LUMINA</a>
+        <nav class="hidden items-center gap-8 md:flex">
+          <a href="collections.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Collections</a>
+          <a href="about.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">About</a>
+          <a href="contact.html" class="text-sm uppercase tracking-[0.25em] text-white">Contact</a>
+          <a href="user.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Account</a>
+          <a href="admin.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Admin</a>
+          <a id="authNavItem" href="auth.html" class="text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Login</a>
+        </nav>
+        <button id="menuButtonContact" class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white md:hidden">
+          <span class="sr-only">Toggle navigation</span>
+          <svg viewBox="0 0 24 24" class="h-6 w-6 menu-toggle-icon" fill="none" stroke="currentColor" stroke-width="2">
+            <path class="icon-hamburger" d="M4 6h16M4 12h16M4 18h16" />
+            <path class="icon-close" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+      <div id="mobileMenuContact" class="drawer-closed nav-drawer border-t border-white/10 bg-[#04070f]/95 px-6 py-5 md:hidden">
+        <a href="collections.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Collections</a>
+        <a href="about.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">About</a>
+        <a href="contact.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white">Contact</a>
+        <a href="user.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Account</a>
+        <a href="admin.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Admin</a>
+        <a id="authMobileItem" href="auth.html" class="block py-3 text-sm uppercase tracking-[0.25em] text-white/70 transition hover:text-white">Login</a>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-7xl px-6 py-20 lg:py-24">
+      <section class="text-center">
+        <p class="text-sm uppercase tracking-[0.35em] text-cyan-300">Get in touch</p>
+        <h1 class="mt-4 text-5xl font-semibold tracking-tight text-white sm:text-6xl">Start your luminous journey.</h1>
+        <p class="mx-auto mt-6 max-w-2xl text-lg leading-8 text-white/70">Whether you're commissioning a custom piece or preparing for a private consultation, we’re here to help.</p>
+      </section>
+
+      <section class="mt-16 grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
+        <div class="rounded-[2rem] border border-white/10 bg-white/5 p-10 shadow-[0_30px_90px_-60px_rgba(0,0,0,0.7)] backdrop-blur-xl">
+          <h2 class="text-3xl font-semibold text-white">Visit our atelier</h2>
+          <p class="mt-6 text-white/70 leading-8">Experience our collection in a private setting or book a virtual consultation for a customized design process.</p>
+          <div class="mt-8 space-y-6 text-white/70">
+            <div>
+              <p class="text-sm uppercase tracking-[0.25em] text-white/50">Location</p>
+              <p>Latitude Tower, 5th Floor, 128 Aurora Avenue, Neo City</p>
+            </div>
+            <div>
+              <p class="text-sm uppercase tracking-[0.25em] text-white/50">Email</p>
+              <p>hello@lumina-jewelry.com</p>
+            </div>
+            <div>
+              <p class="text-sm uppercase tracking-[0.25em] text-white/50">Phone</p>
+              <p>+1 (555) 013-2046</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-[2rem] border border-white/10 bg-white/5 p-10 shadow-[0_30px_90px_-60px_rgba(0,0,0,0.7)] backdrop-blur-xl">
+          <form id="contactForm" class="space-y-6" method="post" action="/api/contact">
+            <div>
+              <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" required />
+            </div>
+            <div>
+              <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300" required />
+            </div>
+            <div>
+              <label class="text-sm uppercase tracking-[0.25em] text-white/50" for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell us about your dream piece" class="mt-3 w-full rounded-3xl border border-white/10 bg-[#0b1421] px-5 py-4 text-white outline-none transition focus:border-cyan-300 " required></textarea>
+            </div>
+            <button type="submit" class="inline-flex w-full items-center justify-center rounded-full bg-cyan-400 px-6 py-4 text-sm font-semibold uppercase tracking-[0.25em] text-slate-950 transition hover:bg-cyan-300">Send message</button>
+            <p id="formFeedback" class="hidden rounded-3xl border border-transparent bg-white/10 px-5 py-4 text-sm text-cyan-200"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-white/10 bg-[#04070f] px-6 py-10 text-white/60">
+      <div class="mx-auto flex max-w-7xl flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
+        <p class="text-sm">© 2026 LUMINA Jewelry. Crafted for luminous lives.</p>
+        <div class="flex flex-wrap gap-6 text-sm">
+          <a href="index.html" class="hover:text-white">Home</a>
+          <a href="collections.html" class="hover:text-white">Collections</a>
+          <a href="about.html" class="hover:text-white">About</a>
+          <a href="contact.html" class="hover:text-white">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="session.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
